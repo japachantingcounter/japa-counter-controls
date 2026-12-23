@@ -1,0 +1,48 @@
+---
+title: "Japa Counter Controls and Settings"
+description: "A reference to the controls in Japa Counter, a free online japa counter and 108-bead mala tracker."
+format:
+  html:
+    toc: true
+---
+
+[Japa Counter](https://japachantingcounter.com/) is a free online japa counter and 108-bead mala tracker. It runs in the browser with no signup or login. This page lists its controls and settings for quick reference.
+
+## Counting
+
+| Action | How |
+|---|---|
+| Count one repetition | Tap the lotus on screen |
+| Count from a keyboard | Press Space or Enter |
+| Complete a mala | Reach 108 taps; the mala total goes up by one |
+
+## Round size
+
+Before a session, choose a round of 11, 21, 54 or 108 repetitions, or enter a custom number.
+
+## Mantras
+
+- The default mantra is [Om](https://japachantingcounter.com/counter/om).
+- The [Mantra Library](https://japachantingcounter.com/mantra-library) has 30 curated mantras.
+- You can add a custom mantra.
+- A toggle switches the mantra display between its original script and English.
+
+Mantras with their own counter page include [Gayatri Mantra](https://japachantingcounter.com/counter/gayatri-mantra), [Maha Mrityunjaya](https://japachantingcounter.com/counter/maha-mrityunjaya), [Om Namah Shivaya](https://japachantingcounter.com/counter/om-namah-shivaya), [Hare Krishna Mahamantra](https://japachantingcounter.com/counter/hare-krishna-mahamantra), [Om Mani Padme Hum](https://japachantingcounter.com/counter/om-mani-padme-hum) and [Waheguru](https://japachantingcounter.com/counter/waheguru).
+
+## Session tools
+
+- Session timer, with a countdown mode
+- Background music
+- Tap click sound
+- Live writing canvas, which you can download as an image and share
+
+A separate [meditation timer](https://japachantingcounter.com/meditation-timer) is also available. A soft bell marks the end of the session.
+
+## Saving and offline use
+
+Your current count, completed malas and lifetime total are saved on your device. Once the page has loaded, the counter works without an internet connection.
+
+## Further reading
+
+- [How many malas per day?](https://japachantingcounter.com/blog/how-many-malas-per-day)
+- [How to use mala beads](https://japachantingcounter.com/blog/how-to-use-mala-beads)
